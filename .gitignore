@@ -1,0 +1,11 @@
+.gradle/
+build/
+*.bin
+*.lock
+.DS_Store
+FONTS/bin/
+bin/
+FONTS/src/main/resources/glove.6B.50d.txt
+FONTS/bin/
+bin/
+*.txt
